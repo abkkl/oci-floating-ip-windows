@@ -1,0 +1,25 @@
+{
+  "region": "us-ashburn-1",
+  "subnetId": "ocid1.subnet.oc1.iad.example-subnet",
+  "allowedVnicIds": [
+    "ocid1.vnic.oc1.iad.example-node-a",
+    "ocid1.vnic.oc1.iad.example-node-b"
+  ],
+  "vips": [
+    {
+      "address": "192.0.2.50",
+      "privateIpId": "ocid1.privateip.oc1.iad.example-vip-a"
+    },
+    {
+      "address": "192.0.2.51",
+      "privateIpId": "ocid1.privateip.oc1.iad.example-vip-b"
+    }
+  ],
+  "schedule": {
+    "taskName": "OCI-WSFC-VIP",
+    "intervalMinutes": 1,
+    "startupDelaySeconds": 30,
+    "executionTimeoutSeconds": 90,
+    "eventQueryFile": null
+  }
+}
